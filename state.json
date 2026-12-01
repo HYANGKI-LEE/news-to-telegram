@@ -1208,6 +1208,7 @@
     "19690"
   ],
   "IB토마토_금융": [
+    "20293",
     "20320",
     "20313",
     "20291",
@@ -1506,8 +1507,7 @@
     "19343",
     "19324",
     "19378",
-    "19345",
-    "19331"
+    "19345"
   ],
   "IB토마토_Deal": [
     "20317",
@@ -4423,7 +4423,6 @@
     "4445344"
   ],
   "_global_sent_urls": [
-    "hankyung:2026112631151",
     "hankyung:2026112632191",
     "dealsite:173629",
     "edaily:04162326645649656",
@@ -7422,7 +7421,8 @@
     "dealsite:173766",
     "chosun:GXSVKLP5DJDDFNQ2ZPSIAJOWSI",
     "chosun:WK43FUWNDJAT5BFLYBHBWLAXWU",
-    "dealsite:173604"
+    "dealsite:173604",
+    "ibtomato:20293"
   ],
   "조선비즈_증권": [
     "G3CVA56YCNAYVF3I4MH2WKLTS4",
