@@ -4121,6 +4121,7 @@
     "4445163"
   ],
   "연합인포_증권": [
+    "4447670",
     "4447654",
     "4447631",
     "4447629",
@@ -4419,11 +4420,9 @@
     "4445453",
     "4445449",
     "4445445",
-    "4445441",
-    "4445409"
+    "4445441"
   ],
   "_global_sent_urls": [
-    "dealsite:173647",
     "dealsite:173649",
     "chosun:AB263HUQ7JDXBAB4A5T6BI2GSQ",
     "chosun:ZLWKDCWJXZATTFIYST25J7KMPI",
@@ -7422,7 +7421,8 @@
     "thebell:202612021042452840104089",
     "thebell:202612021102322960107030",
     "hankyung:202612023908i",
-    "chosun:DCPXGIQ6RJEZNGTV3YC3SJ4ZC4"
+    "chosun:DCPXGIQ6RJEZNGTV3YC3SJ4ZC4",
+    "einfomax:4447670"
   ],
   "조선비즈_증권": [
     "GEYTQMRYGUYTGZBYGI2DAMRWGQ",
