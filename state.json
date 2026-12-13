@@ -3835,6 +3835,8 @@
     "166373"
   ],
   "연합인포_IB/기업": [
+    "4449320",
+    "4449319",
     "4449317",
     "4449316",
     "4449303",
@@ -4132,9 +4134,7 @@
     "4446419",
     "4446417",
     "4446411",
-    "4446407",
-    "4446408",
-    "4446403"
+    "4446407"
   ],
   "연합인포_증권": [
     "4449310",
@@ -4439,8 +4439,6 @@
     "4446659"
   ],
   "_global_sent_urls": [
-    "thebell:202612081722595520103442",
-    "hankyung:2026120873841",
     "hankyung:2026120873871",
     "hankyung:2026120874111",
     "hankyung:2026120874081",
@@ -7438,7 +7436,9 @@
     "chosun:LJM7RYW7DRFHTFGBQVNXIWUEI4",
     "chosun:2LS5IXGPQVCTRBMNHDKZWY2Q6A",
     "chosun:GE4DCYLEMRRGKNZVMUYTCZDGGA",
-    "chosun:2LS5IXGPQVCTRBMNHDKZWY2Q6A"
+    "chosun:2LS5IXGPQVCTRBMNHDKZWY2Q6A",
+    "einfomax:4449319",
+    "einfomax:4449320"
   ],
   "조선비즈_증권": [
     "GE4DCYLEMRRGKNZVMUYTCZDGGA",
