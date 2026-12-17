@@ -906,6 +906,7 @@
     "202612152221362720107413"
   ],
   "IB토마토_산업": [
+    "20468",
     "20489",
     "20492",
     "20490",
@@ -1204,8 +1205,7 @@
     "19884",
     "19893",
     "19887",
-    "19883",
-    "19879"
+    "19883"
   ],
   "IB토마토_금융": [
     "20466",
@@ -3091,6 +3091,10 @@
     "2026121152991"
   ],
   "딜사이트_산업": [
+    "174817",
+    "174712",
+    "174690",
+    "174610",
     "174882",
     "174878",
     "174906",
@@ -3386,11 +3390,7 @@
     "174137",
     "174062",
     "174061",
-    "174274",
-    "174292",
-    "174221",
-    "174270",
-    "174172"
+    "174274"
   ],
   "딜사이트_증권": [
     "174791",
@@ -3695,6 +3695,7 @@
     "172680"
   ],
   "딜사이트_인수합병": [
+    "174712",
     "174330",
     "171512",
     "174659",
@@ -4452,12 +4453,6 @@
     "4447331"
   ],
   "_global_sent_urls": [
-    "thebell:202612141403465880109542",
-    "thebell:202612141445494640101777",
-    "thebell:202612141010256840103145",
-    "thebell:202612141355417040105822",
-    "thebell:202612141038382680103415",
-    "thebell:202612141403465880109542",
     "einfomax:4449467",
     "hankyung:202612148100g",
     "dealsite:174611",
@@ -7451,7 +7446,13 @@
     "einfomax:4450206",
     "hankyung:202612176805i",
     "dealsite:174791",
-    "chosun:G4ZDIYZRGQZGEZRSGZRDCNLDGY"
+    "chosun:G4ZDIYZRGQZGEZRSGZRDCNLDGY",
+    "ibtomato:20468",
+    "dealsite:174610",
+    "dealsite:174690",
+    "dealsite:174712",
+    "dealsite:174817",
+    "dealsite:174712"
   ],
   "조선비즈_증권": [
     "G4ZDIYZRGQZGEZRSGZRDCNLDGY",
@@ -8082,9 +8083,10 @@
     "R2B4Y54B4NFTFKXWZUJ56LQBMI",
     "MASVJKN5Z5AUHNPL7Y44AJFDRY",
     "VECCWLIKOFFNZIRM5SIZW5LZ6I",
-    "MC5KFA5DPZECXOYTDOAQKDXZNM",
+    "P6LDCGPFZJCKHFZWE47NIXC5UI",
     "Q5765M5TQZBJRAARSZXBO5MUSI",
     "OGEHNVW3YNHFFBGKYLZR6NY6FM",
+    "MC5KFA5DPZECXOYTDOAQKDXZNM",
     "7Z5VM3CRMZEGDKEP66CL733QE4",
     "PHWAG3OVBRALTJO3IEZ44WHKRE",
     "AXZCAEWUMVDURDX62LW2CBSIPM",
@@ -8099,7 +8101,6 @@
     "DGJECBIPNBB7TKAF72HIAQUZQE",
     "Y7RPOOGQSFH2BGGLPIFBSDBSTI",
     "VAHAHUJYHBFJBNRIGUJRU2A4HA",
-    "P6LDCGPFZJCKHFZWE47NIXC5UI",
     "PJATIPTDN5AETHOPXCQH6PMW5U",
     "7ELX5J2NE5FQ3EXXORE6UJUOLQ",
     "3SCC5HNOXBEUJNOPEG5CMXI6LE",
