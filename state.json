@@ -3848,6 +3848,7 @@
     "166373"
   ],
   "연합인포_IB/기업": [
+    "4450204",
     "4450168",
     "4450169",
     "4450164",
@@ -4146,8 +4147,7 @@
     "4447483",
     "4447461",
     "4447460",
-    "4447455",
-    "4447454"
+    "4447455"
   ],
   "연합인포_증권": [
     "4450161",
@@ -4452,7 +4452,6 @@
     "4447331"
   ],
   "_global_sent_urls": [
-    "thebell:202612141403465880109542",
     "thebell:202612141445494640101777",
     "thebell:202612141010256840103145",
     "thebell:202612141355417040105822",
@@ -7451,7 +7450,8 @@
     "chosun:MFSWIMBUGA4TEYRVGVSTKOBUMQ",
     "chosun:GM2WKYRWMQZTIZBVG42GKNRRGM",
     "chosun:HEZDEZJSGQ2GKODGGA3DINBWHE",
-    "chosun:PJATIPTDN5AETHOPXCQH6PMW5U"
+    "chosun:PJATIPTDN5AETHOPXCQH6PMW5U",
+    "einfomax:4450204"
   ],
   "조선비즈_증권": [
     "HEZDEZJSGQ2GKODGGA3DINBWHE",
