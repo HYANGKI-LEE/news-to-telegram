@@ -3092,6 +3092,7 @@
   ],
   "딜사이트_산업": [
     "175001",
+    "175002",
     "174968",
     "174990",
     "174962",
@@ -3389,8 +3390,7 @@
     "174350",
     "174238",
     "174346",
-    "174343",
-    "174249"
+    "174343"
   ],
   "딜사이트_증권": [
     "174974",
@@ -4454,7 +4454,6 @@
     "4447478"
   ],
   "_global_sent_urls": [
-    "thebell:202612151449510400103893",
     "thebell:202612151426194240109451",
     "thebell:202612151139473800103578",
     "thebell:202612151435497960101084",
@@ -7453,13 +7452,14 @@
     "thebell:202612201413132000103925",
     "thebell:202612201413132000103925",
     "einfomax:4450509",
-    "dealsite:175001"
+    "dealsite:175001",
+    "dealsite:175002"
   ],
   "조선비즈_증권": [
     "BWC6ZMRPFVAV5GSPM52QOGVDX4",
     "3DH4ZCAYGNGJJHYGLRVSCFVKY4",
-    "MZSTEMLDGQ3DEY3CMQ3WIMZRMM",
     "G4YGCYJUMZQTEM3FHAZTQMBXHE",
+    "MZSTEMLDGQ3DEY3CMQ3WIMZRMM",
     "GAYDCNBZHE4TSN3BMRQWINJTGA",
     "GNTDEZJUGI4GCYZTME4TIMBQG4",
     "A5EAB22Z5VHE7ICQRBMBEBI5RU",
