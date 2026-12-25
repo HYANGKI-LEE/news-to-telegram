@@ -3853,6 +3853,7 @@
     "166373"
   ],
   "연합인포_IB/기업": [
+    "4451327",
     "4451283",
     "4451282",
     "4451272",
@@ -4151,8 +4152,7 @@
     "4448679",
     "4448665",
     "4448663",
-    "4448657",
-    "4448654"
+    "4448657"
   ],
   "연합인포_증권": [
     "4451315",
@@ -4457,7 +4457,6 @@
     "4448127"
   ],
   "_global_sent_urls": [
-    "thebell:202612211513071920103862",
     "thebell:202612211449193160105824",
     "thebell:202612211501418320102248",
     "thebell:202612211510271840107427",
@@ -7456,7 +7455,8 @@
     "dealsite:175072",
     "chosun:MU4GGZJYGY3DCOLGMFSTOZBXGY",
     "hankyung:202612241216i",
-    "chosun:YWJ4OGSSUFF4HHSALGPBXAGHNY"
+    "chosun:YWJ4OGSSUFF4HHSALGPBXAGHNY",
+    "einfomax:4451327"
   ],
   "조선비즈_증권": [
     "MU4GGZJYGY3DCOLGMFSTOZBXGY",
