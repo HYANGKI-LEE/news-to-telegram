@@ -906,6 +906,7 @@
     "202612221731232400102443"
   ],
   "IB토마토_산업": [
+    "20545",
     "20575",
     "20573",
     "20548",
@@ -1204,8 +1205,7 @@
     "19963",
     "19962",
     "19995",
-    "19985",
-    "19956"
+    "19985"
   ],
   "IB토마토_금융": [
     "20569",
@@ -3396,6 +3396,8 @@
   "딜사이트_증권": [
     "175216",
     "175153",
+    "175231",
+    "175228",
     "175253",
     "175349",
     "175341",
@@ -3691,9 +3693,7 @@
     "173130",
     "173266",
     "173185",
-    "172597",
-    "173246",
-    "173243"
+    "172597"
   ],
   "딜사이트_인수합병": [
     "175217",
@@ -4457,9 +4457,6 @@
     "4448203"
   ],
   "_global_sent_urls": [
-    "einfomax:4450659",
-    "hankyung:2026122136681",
-    "hankyung:202612213689i",
     "hankyung:2026122137011",
     "chosun:M7QZ47BD7BDK7C3IYAIXCDT4NQ",
     "thebell:202612211636115240105661",
@@ -7456,7 +7453,10 @@
     "chosun:XOWNRMXVGRF35J27M4K52XGMHA",
     "chosun:BJEHDKWVMFGKLMLVA7XU5NJBO4",
     "chosun:XOWNRMXVGRF35J27M4K52XGMHA",
-    "chosun:B22F6DMLNZAT7INCYDLTGVVAGY"
+    "chosun:B22F6DMLNZAT7INCYDLTGVVAGY",
+    "ibtomato:20545",
+    "dealsite:175228",
+    "dealsite:175231"
   ],
   "조선비즈_증권": [
     "MP5WOZPP5BETTBBWPIJT7IBFZQ",
@@ -7488,8 +7488,8 @@
     "NOTZ5YEGRVGAVEWZFOODHTHSCE",
     "HFSWKZTCMI4DOMRTHA2WKYLGHA",
     "XOWNRMXVGRF35J27M4K52XGMHA",
-    "NEEA5WJHHJA4ZBA7NB637ACRYY",
     "BJEHDKWVMFGKLMLVA7XU5NJBO4",
+    "NEEA5WJHHJA4ZBA7NB637ACRYY",
     "T2O6ELQMGNGZ7ORAZNW3QQ67NI",
     "B5MB5N2SC5C5HOYHIJPFDXYALA",
     "F4XOCR3I2REPNOX6ERHYNM6RKM",
