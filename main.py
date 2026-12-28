@@ -452,6 +452,20 @@ def commit_and_push(sent_count):
             print(f"[WARN] git push failed: {result.stderr}", file=sys.stderr)
 
 
+# Market wraps (시황/마감) the reader does not want. "마감" alone is not enough:
+# "청약 마감" etc. are company news.
+MARKET_WRAP_PATTERNS = [
+    re.compile(r"^(코스피|코스닥)"),
+    re.compile(r"^\[[^\]]*(마감|개장|시황|마켓뷰)[^\]]*\]"),
+    re.compile(r"^\[증시"),
+    re.compile(r"(코스피|코스닥|증시|환율|원[·/]달러|국고채|국채).*마감\s*(\([^)]*\))?$"),
+]
+
+
+def is_market_wrap(title):
+    return any(p.search(title) for p in MARKET_WRAP_PATTERNS)
+
+
 def main():
     config = load_json(CONFIG_PATH, {})
     token = os.environ.get("TELEGRAM_BOT_TOKEN") or config.get("telegram_bot_token")
@@ -495,7 +509,7 @@ def main():
             # into the article link, so the same article gets a different
             # URL depending on which of our sources found it.
             canonical = f"{source_type}:{aid}"
-            if canonical not in global_sent_set:
+            if canonical not in global_sent_set and not is_market_wrap(title):
                 text = f"{title}\n{url}"
                 if send_telegram(token, chat_id, text):
                     sent_count += 1
