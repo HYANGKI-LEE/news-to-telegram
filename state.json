@@ -1,5 +1,6 @@
 {
   "IB토마토_산업": [
+    "20557",
     "20586",
     "20590",
     "20581",
@@ -298,8 +299,7 @@
     "19983",
     "19981",
     "19978",
-    "19973",
-    "19976"
+    "19973"
   ],
   "IB토마토_금융": [
     "20563",
@@ -2488,6 +2488,8 @@
     "174756"
   ],
   "딜사이트_증권": [
+    "175427",
+    "175316",
     "175401",
     "175379",
     "175375",
@@ -2785,9 +2787,7 @@
     "173319",
     "173292",
     "173303",
-    "173300",
-    "173297",
-    "173288"
+    "173300"
   ],
   "딜사이트_인수합병": [
     "175217",
@@ -3551,9 +3551,6 @@
     "4448242"
   ],
   "_global_sent_urls": [
-    "einfomax:4450871",
-    "ibtomato:20536",
-    "chosun:P42DYLLX3FCVBORUAITKDVJOPY",
     "chosun:F3ZQOMWGGRAQJNVAYRZPLDMJJI",
     "chosun:P42DYLLX3FCVBORUAITKDVJOPY",
     "thebell:202612221702322760106111",
@@ -6550,7 +6547,10 @@
     "chosun:MU2TQYZWG5SWKZLGGQZDOMLCGU",
     "chosun:G42TGNDDGUZWKZDFGY3GKOLCMM",
     "chosun:JZ4GMGLD7NCRRHM73TYYRVZMKY",
-    "chosun:MNQTOZBRGFRTINDFME4TCYRVMU"
+    "chosun:MNQTOZBRGFRTINDFME4TCYRVMU",
+    "ibtomato:20557",
+    "dealsite:175316",
+    "dealsite:175427"
   ],
   "조선비즈_증권": [
     "MNQTOZBRGFRTINDFME4TCYRVMU",
