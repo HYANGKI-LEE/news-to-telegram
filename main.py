@@ -475,6 +475,18 @@ def is_market_wrap(title):
     return any(p.search(title) for p in MARKET_WRAP_PATTERNS)
 
 
+# Plain personnel / obituary notices. Deliberately narrow: 내정, 선임, 승진 etc.
+# are real management news and stay.
+NOTICE_PATTERNS = [
+    re.compile(r"^\[(인사|부고|부음)\]"),
+    re.compile(r"부친상|모친상|빙부상|빙모상|씨\s*(장인상|장모상|시부상|시모상)"),
+]
+
+
+def is_notice(title):
+    return any(p.search(title) for p in NOTICE_PATTERNS)
+
+
 def main():
     config = load_json(CONFIG_PATH, {})
     token = os.environ.get("TELEGRAM_BOT_TOKEN") or config.get("telegram_bot_token")
@@ -518,7 +530,7 @@ def main():
             # into the article link, so the same article gets a different
             # URL depending on which of our sources found it.
             canonical = f"{source_type}:{aid}"
-            if canonical not in global_sent_set and not is_market_wrap(title):
+            if canonical not in global_sent_set and not (is_market_wrap(title) or is_notice(title)):
                 text = f"{title}\n{url}"
                 if send_telegram(token, chat_id, text):
                     sent_count += 1
