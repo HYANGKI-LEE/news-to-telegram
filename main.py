@@ -461,10 +461,13 @@ def commit_and_push(sent_count):
 # Market wraps (시황/마감) the reader does not want. "마감" alone is not enough:
 # "청약 마감" etc. are company news.
 MARKET_WRAP_PATTERNS = [
-    re.compile(r"^(코스피|코스닥)"),
-    re.compile(r"^\[[^\]]*(마감|개장|시황|마켓뷰)[^\]]*\]"),
-    re.compile(r"^\[증시"),
-    re.compile(r"(코스피|코스닥|증시|환율|원[·/]달러|국고채|국채).*마감\s*(\([^)]*\))?$"),
+    # index moves; "코스닥 상장/예심 ..." is company news, so it stays
+    re.compile(r"^(코스피|코스닥)(?!\s*(시장\s*)?(상장|이전|입성|예심))"),
+    re.compile(r"^\[[^\]]*(마감|개장|시황|마켓뷰|특징주|서환|환시)[^\]]*\]"),
+    re.compile(r"^\[(증시|주식 매매|주요\s?경제지표)"),
+    re.compile(r"^(뉴욕|유럽|중국|일본)\s?증시"),
+    re.compile(r"^(원[·/-]달러|달러[·/-]원)"),
+    re.compile(r"(코스피|코스닥|증시|환율|원[·/-]달러|달러[·/-]원|국고채|국채).*마감\s*(\([^)]*\))?$"),
 ]
 
 
