@@ -112,11 +112,21 @@ def dedup_by_id(items):
 
 
 def parse_thebell(raw):
-    # thebell's own article key embeds its publish timestamp
-    # (YYYYMMDDHHMMSS + serial), so use that directly.
+    # Read only the page's own list (div.listBox). The headline, sidebar and
+    # most-read blocks around it repeat on every thebell page and are not what
+    # was asked for. List links have unquoted hrefs and keep the title in <dt>.
+    start = raw.find('class="listBox"')
+    end = raw.find('class="asideBox"', start)
+    if start < 0 or end < 0:
+        raise RuntimeError("thebell list area not found (page layout changed?)")
     items = []
-    for m in re.finditer(r'href="(/front/newsview\.asp\?[^"]*key=(\d+)[^"]*)"[^>]*>([^<]*)', raw):
-        title = clean(m.group(3))
+    for m in re.finditer(
+        r'<a href=["\']?(/front/newsview\.asp\?[^\s"\'>]*key=(\d+)[^\s"\'>]*)["\']?[^>]*>(.*?)</a>',
+        raw[start:end],
+        re.S,
+    ):
+        heading = re.search(r"<dt>(.*?)</dt>", m.group(3), re.S)
+        title = clean(re.sub(r"<[^>]+>", "", heading.group(1))) if heading else ""
         if not title:
             continue
         key = m.group(2)
