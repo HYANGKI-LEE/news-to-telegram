@@ -449,7 +449,13 @@ def commit_and_push(sent_count):
         git("commit", "-m", f"update state ({sent_count} sent)")
         result = git("push")
         if result.returncode != 0:
-            print(f"[WARN] git push failed: {result.stderr}", file=sys.stderr)
+            # main moved while we ran (e.g. a code change): replay and retry,
+            # otherwise the next run would re-send everything from this one
+            git("pull", "--rebase", "origin", "main")
+            result = git("push")
+        if result.returncode != 0:
+            print(f"[ERROR] git push failed: {result.stderr}", file=sys.stderr)
+            sys.exit(1)
 
 
 # Market wraps (시황/마감) the reader does not want. "마감" alone is not enough:

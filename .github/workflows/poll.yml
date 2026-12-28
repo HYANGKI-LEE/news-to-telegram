@@ -1,8 +1,8 @@
 name: Poll news and send to Telegram
 
 on:
-  schedule:
-    - cron: '*/10 * * * *'
+  # Triggered every 10 minutes by Google Apps Script. Do not add a
+  # `schedule:` as well: two triggers a few seconds apart double-send.
   workflow_dispatch: {}
 
 permissions:
@@ -20,7 +20,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
+      # Without ref, a queued run checks out the commit that was current when
+      # it was triggered and re-sends what the previous run just sent.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
