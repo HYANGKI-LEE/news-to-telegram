@@ -2489,6 +2489,7 @@
   ],
   "딜사이트_증권": [
     "175512",
+    "175513",
     "175567",
     "175576",
     "175599",
@@ -2786,8 +2787,7 @@
     "173439",
     "173442",
     "173499",
-    "173503",
-    "173112"
+    "173503"
   ],
   "딜사이트_인수합병": [
     "175527",
@@ -3555,7 +3555,6 @@
     "4448768"
   ],
   "_global_sent_urls": [
-    "dealsite:175225",
     "chosun:H6SYZJUNKVBMXEZYCGQV36C2KQ",
     "chosun:H6SYZJUNKVBMXEZYCGQV36C2KQ",
     "thebell:202612231601542760103067",
@@ -6554,7 +6553,8 @@
     "dealsite:175512",
     "dealsite:175527",
     "chosun:YZLB67S7KVEVZBNOZQIAH53CFE",
-    "chosun:LI7CPRWZVJAVNLRNMTH6BYNRMY"
+    "chosun:LI7CPRWZVJAVNLRNMTH6BYNRMY",
+    "dealsite:175513"
   ],
   "조선비즈_증권": [
     "LI7CPRWZVJAVNLRNMTH6BYNRMY",
