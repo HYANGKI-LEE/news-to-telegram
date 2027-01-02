@@ -2186,6 +2186,7 @@
     "202612240658g"
   ],
   "딜사이트_산업": [
+    "175703",
     "175370",
     "175672",
     "175699",
@@ -2484,8 +2485,7 @@
     "175028",
     "174884",
     "175025",
-    "174881",
-    "174815"
+    "174881"
   ],
   "딜사이트_증권": [
     "175680",
@@ -3558,7 +3558,6 @@
     "4448892"
   ],
   "_global_sent_urls": [
-    "ibtomato:20548",
     "einfomax:4451164",
     "dealsite:174964",
     "chosun:CVG5IHXGBVBSPBPXFJPOY53ITY",
@@ -6557,7 +6556,8 @@
     "dealsite:175370",
     "einfomax:4452196",
     "chosun:M47SB3TGJZH5XJ6YJ2XPPWCGLU",
-    "chosun:M47SB3TGJZH5XJ6YJ2XPPWCGLU"
+    "chosun:M47SB3TGJZH5XJ6YJ2XPPWCGLU",
+    "dealsite:175703"
   ],
   "조선비즈_증권": [
     "ARFB433T4FEXBFBRQB3CX4OJOQ",
